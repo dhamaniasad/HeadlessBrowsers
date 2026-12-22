@@ -58,7 +58,7 @@ Name  | About  | Supported Languages | License
 Name  | About  | Supported Languages | License
 :------------ |:---------------| :----- | :-----------
 |[Awesomium](http://www.awesomium.com/) | Chromium-based headless browser engine|C++, .NET| Free/Commercial |
-|[StaticBox](https://staticbox.co/vs/browserbase?ref=headless_browsers) | Hosted real Chrome over CDP/MCP on a fixed US home IP that keeps cookies and logins across runs for staging and QA testing |JavaScript, Python, HTTP, MCP| Free trial/Commercial |
+|[StaticBox](https://staticbox.co/vs/browserbase?ref=headless_browsers) | Hosted always-on Chrome for Playwright, Puppeteer and AI agents over CDP or MCP, on a fixed US home IP that keeps cookies and logins between runs |JavaScript, Python, HTTP, MCP| Free trial/Commercial |
 |[Headless Chromium](https://chromium.googlesource.com/chromium/src/+/lkgr/headless/README.md) | Chromium feature activated with the `--headlesss` flag, currently availible in the nightly build of Chromium, not yet released|C++| Opensource |
 |[Puppeteer](https://github.com/GoogleChrome/puppeteer) | Headless Chrome Node API from the Chrome DevTools team|JavaScript| Apache |
 |[PuppeteerSharp](https://github.com/kblok/puppeteer-sharp) | PuppeteerSharp is a .NET port of the official Headless Chrome Node.JS Puppeteer API|.NET| MIT |
