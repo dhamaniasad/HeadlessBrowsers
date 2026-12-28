@@ -26,6 +26,7 @@ Name  | About  | Supported Languages | License
 
 Name  | About  | Supported Languages | License
 :------------ |:---------------| :----- | :-----------
+|[Browser4](https://github.com/platonai/Browser4) | Browser4 drives Chromium-based and other engines (Chrome, Edge, Brave, Lightpanda, and more) over CDP through one CLI, MCP server and REST API, adding ARIA snapshots, X-SQL extraction, crawling and swarm scale-out. |Any (CLI, MCP, REST)| Apache 2.0 |
 |[CasperJS](http://casperjs.org/) | [[Unmaintained]](https://github.com/casperjs/casperjs) CasperJS is an open source navigation scripting & testing utility written in Javascript for the PhantomJS WebKit headless browser and SlimerJS (Gecko).        |   JavaScript | MIT |
 |[Geb](http://www.gebish.org/) | Geb is a Groovy interface to WebDriver.|Groovy| Apache |
 |[Playwright](https://github.com/microsoft/playwright) | Playwright is a Node library to automate the Chromium, WebKit and Firefox browsers with a single API |TypeScript| Apache |
